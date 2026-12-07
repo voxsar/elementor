@@ -10,9 +10,9 @@
   },
   "author": "Elementor Team",
   "dependencies": {
-	"backstopjs": "^6.1.4",
-	"canvas": "^2.10.2",
+	"backstopjs": "^6.3.25",
+	"canvas": "^3.2.3",
 	"merge-images": "^2.0.0",
-	"node-fetch": "^3.3.0"
+	"node-fetch": "^3.3.1"
   }
 }
